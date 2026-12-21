@@ -1,0 +1,10 @@
+{
+  "routes": [
+    { "path": "/", "title": "Hafsa Aqeel — Portfolio" },
+    { "path": "/projects/productpulse", "title": "ProductPulse — Case Study" },
+    { "path": "/projects/safelens", "title": "SafeLens — Case Study" },
+    { "path": "/projects/psyshield", "title": "PsyShield — Case Study" },
+    { "path": "/projects/energy-aware-mtd", "title": "Energy-Aware Moving Target Defense — Case Study" },
+    { "path": "/projects/carbon-aware-advisor", "title": "Carbon-Aware Human Activity Advisor — Case Study" }
+  ]
+}
